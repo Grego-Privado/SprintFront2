@@ -71,24 +71,50 @@ app.get("/api/home", (_req, res) => {
 });
 
 // (ganchos p/ futuras páginas)
-app.get("/api/sobre", (_req, res) => {
-  res.json({
-    title: "Sobre o Projeto",
-    body:
-      "Conteúdo sobre missão, visão, equipe e a importância do futebol feminino. (Mock — você preencherá depois.)"
-  });
-});
-
 app.get("/api/social", (_req, res) => {
   res.json({
-    title: "Redes & Comunidade",
-    links: [
-      { label: "Instagram", url: "#" },
-      { label: "Twitter/X", url: "#" },
-      { label: "YouTube", url: "#" }
+    title: "Rede de Jogadoras",
+    profiles: [
+      {
+        id: 1,
+        name: "Ana Souza",
+        position: "Atacante",
+        club: "Passa a Bola FC",
+        photo: "/ana.jpg", // coloque esse arquivo em frontend/public/ana.jpg
+        tags: ["Velocidade", "Finalização"],
+        bio: "Atacante de profundidade, destaque nas últimas temporadas."
+      },
+      {
+        id: 2,
+        name: "Bruna Lima",
+        position: "Meia",
+        club: "Estrelas do Sul",
+        photo: "/bruna.jpg",
+        tags: ["Visão de jogo", "Assistências"],
+        bio: "Meia criativa, especialista em passes decisivos."
+      },
+      {
+        id: 3,
+        name: "Camila Rocha",
+        position: "Zagueira",
+        club: "UniFem",
+        photo: "/camila.jpg",
+        tags: ["Força", "Desarme"],
+        bio: "Líder de defesa, ótima no jogo aéreo."
+      },
+      {
+        id: 4,
+        name: "Daniela Pires",
+        position: "Goleira",
+        club: "Aurora",
+        photo: "/daniela.jpg",
+        tags: ["Reflexo", "Saída de bola"],
+        bio: "Defesas difíceis e reposição rápida."
+      }
     ]
   });
 });
+
 
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => console.log(`API em http://localhost:${PORT}`));

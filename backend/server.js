@@ -5,13 +5,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-/** === DADOS MOCKADOS (Home) ===
- * Você pode depois trocar por banco ou CMS.
- * Usei imagens do Unsplash (livres) só para demo.
- */
+/** === DADOS(Home) === */
 const homeData = {
   hero: {
-    title: "Futebol Feminino em Alta",
+    title: "Futebol Feminino com Zetta",
     subtitle:
       "Notícias, destaques e histórias que impulsionam o jogo delas. Acompanhe o crescimento do futebol feminino no Brasil e no mundo.",
     cta: { label: "Explorar Destaques", href: "#destaques" },
@@ -22,36 +19,36 @@ const homeData = {
     {
       id: 1,
       title: "Campeonato Brasileiro — Rodada eletrizante",
-      img: "https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?q=80&w=1200&auto=format&fit=crop",
+      img: "/imagem1.jpg",
       tag: "BR Feminino",
       link: "#"
     },
     {
       id: 2,
       title: "Seleção: Amistoso com casa cheia",
-      img: "https://images.unsplash.com/photo-1522770179533-24471fcdba45?q=80&w=1200&auto=format&fit=crop",
+      img: "/estadio.jpg",
       tag: "Seleção",
       link: "#"
     },
     {
       id: 3,
       title: "Base forte, futuro brilhante",
-      img: "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=1200&auto=format&fit=crop",
+      img: "/base.jpg",
       tag: "Categorias de Base",
       link: "#"
     },
     {
       id: 4,
       title: "Clássico definido nos acréscimos",
-      img: "https://images.unsplash.com/photo-1526676037777-05a232554f38?q=80&w=1200&auto=format&fit=crop",
+      img: "/classico.jpg",
       tag: "Clássico",
       link: "#"
     },
     {
       id: 5,
-      title: "Estruturas e investimentos em 2025",
-      img: "https://images.unsplash.com/photo-1547347298-4074fc3086f0?q=80&w=1200&auto=format&fit=crop",
-      tag: "Gestão",
+      title: "Transmissão completa",
+      img: "/radio.jpg",
+      tag: "Ao Vivo",
       link: "#"
     }
   ],

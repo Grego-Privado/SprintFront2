@@ -4,6 +4,9 @@ import Footer from "./components/Footer";
 import Home from "./routes/Home";
 import Sobre from "./routes/Sobre";
 import Social from "./routes/Social";
+import Login from "./routes/Login";
+import Register from "./routes/Register";
+import ProtectedRoute from "./auth/ProtectedRoute";
 
 export default function App() {
   return (
@@ -11,9 +14,23 @@ export default function App() {
       <Nav />
       <main className="max-w-6xl mx-auto px-4">
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
+
+          {/* Protegido: Home (e pode proteger outros se quiser) */}
+          <Route
+            path="/"
+            element={
+              <ProtectedRoute>
+                <Home />
+              </ProtectedRoute>
+            }
+          />
+
+          {/* Livre por enquanto */}
           <Route path="/sobre" element={<Sobre />} />
           <Route path="/social" element={<Social />} />
+
           <Route path="*" element={<div className="py-10">Página não encontrada</div>} />
         </Routes>
       </main>
@@ -21,3 +38,4 @@ export default function App() {
     </div>
   );
 }
+

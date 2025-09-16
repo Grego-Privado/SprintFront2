@@ -143,7 +143,7 @@ export default function Home() {
     <img
       src="/fundo.jpg"
       alt=""
-      className="h-full w-full object-cover blur-md md:blur-sm scale-100 brightness-95
+      className="h-full w-full object-cover blur-md md:blur-sm scale-100 brightness-100
                  pointer-events-none select-none"
       draggable="false"
     />

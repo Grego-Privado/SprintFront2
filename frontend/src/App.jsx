@@ -7,6 +7,7 @@ import Social from "./routes/Social";
 import Login from "./routes/Login";
 import Register from "./routes/Register";
 import ProtectedRoute from "./auth/ProtectedRoute";
+import Parceiros from "./routes/Parceiros";
 
 export default function App() {
   return (
@@ -17,7 +18,7 @@ export default function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
 
-          {/* Protegido: Home (e pode proteger outros se quiser) */}
+          {/* Protegido: Home  */}
           <Route
             path="/"
             element={
@@ -30,6 +31,7 @@ export default function App() {
           {/* Livre por enquanto */}
           <Route path="/sobre" element={<Sobre />} />
           <Route path="/social" element={<Social />} />
+          <Route path="/parceiros" element={<Parceiros />} />
 
           <Route path="*" element={<div className="py-10">Página não encontrada</div>} />
         </Routes>

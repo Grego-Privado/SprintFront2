@@ -17,7 +17,9 @@ export default function Nav() {
         <ul className="flex items-center gap-6 text-sm font-medium">
           <li><Link to="/" className="hover:text-pink-400 transition">Home</Link></li>
           <li><Link to="/sobre" className="hover:text-pink-400 transition">Sobre</Link></li>
-          <li><Link to="/social" className="hover:text-pink-400 transition">Rede Social</Link></li>
+          <li><Link to="/social" className="hover:text-pink-400 transition">Social</Link></li>
+          <li><Link to="/parceiros" className="hover:text-pink-400 transition">Passa a Bola</Link></li>
+
 
           {user ? (
             <>

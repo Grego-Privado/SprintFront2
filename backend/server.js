@@ -89,7 +89,7 @@ app.get("/api/home", (_req, res) => {
   res.json(homeData);
 });
 
-// (opcional) sobre, caso você use no front
+//sobre
 app.get("/api/sobre", (_req, res) => {
   res.json({
     title: "Sobre o Projeto",
@@ -139,6 +139,23 @@ app.get("/api/social", (_req, res) => {
         bio: "Defesas difíceis e reposição rápida.",
       },
     ],
+  });
+});
+
+app.get("/api/parceiros", (_req, res) => {
+  res.json({
+    org: {
+      name: "Passa a Bola",
+      handle: "@passaabola",
+      instagram: "https://instagram.com/passaabola",
+      bio: "Projeto que impulsiona a visibilidade do futebol feminino.",
+      logo: "/passaabola.jpg"
+    },
+    people: [
+      { id: 1, name: "Luana Maluf", role: "Co-fundadora", instagram: "https://instagram.com/luanamaluf", photo: "/luana.png", focus: "50% 25%", bio: "não sou influencer, sou comentarista @tvglobo" },
+      { id: 2, name: "Ale Xavier", role: "Co-fundadora", instagram: "https://instagram.com/alexavier", photo: "/ale.jpg", focus: "50% 25%", bio: "futebol ⚽️ e família 🏳️‍🌈, tô no @paramountplus" }
+    ],
+    gallery: []
   });
 });
 

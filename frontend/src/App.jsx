@@ -8,6 +8,7 @@ import Login from "./routes/Login";
 import Register from "./routes/Register";
 import ProtectedRoute from "./auth/ProtectedRoute";
 import Parceiros from "./routes/Parceiros";
+import Quadras from "./routes/Quadras";
 
 export default function App() {
   return (
@@ -32,6 +33,7 @@ export default function App() {
           <Route path="/sobre" element={<Sobre />} />
           <Route path="/social" element={<Social />} />
           <Route path="/parceiros" element={<Parceiros />} />
+          <Route path="/quadras" element={<Quadras />} />
 
           <Route path="*" element={<div className="py-10">Página não encontrada</div>} />
         </Routes>

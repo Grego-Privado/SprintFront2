@@ -12,7 +12,7 @@ export default function App() {
   return (
     <div className="pt-[60px] pb-[60px] bg-zinc-950 min-h-screen text-white">
       <Nav />
-      <main className="max-w-6xl mx-auto px-4">
+      <main className="px-4">
         <Routes>
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />

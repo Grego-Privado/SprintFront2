@@ -137,18 +137,22 @@ export default function Home() {
   return (
     <div className="text-white">
       {/* HERO */}
-      {/* HERO */}
-<section className="relative overflow-hidden outline-none">
-  {hero?.cover && (
+<section className="relative overflow-hidden">
+  {/* fundo borrado */}
+  <div className="absolute inset-0 z-0">
     <img
-      src={hero.cover}
+      src="/fundo.jpg"
       alt=""
-      className="absolute inset-0 w-full h-full object-cover opacity-25 -z-10 pointer-events-none select-none"
+      className="h-full w-full object-cover blur-md md:blur-sm scale-100 brightness-95
+                 pointer-events-none select-none"
       draggable="false"
     />
-  )}
+    {/* véu para legibilidade */}
+    <div className="absolute inset-0 bg-black/30" />
+  </div>
 
-  <div className="relative max-w-6xl mx-auto px-4 py-24">
+  {/* conteúdo */}
+  <div className="relative z-10 max-w-6xl mx-auto px-4 py-24">
     <div className="max-w-2xl">
       <h1 className="text-4xl md:text-6xl font-extrabold leading-tight">
         {hero?.title ?? "Futebol Feminino"}
@@ -180,8 +184,10 @@ export default function Home() {
       </div>
     )}
   </div>
-</section>
 
+  {/* transição suave para os destaques */}
+  <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-zinc-950 z-10" />
+</section>
 
       {/* CARROSSEL */}
       <section id="destaques" className="max-w-6xl mx-auto px-4 py-14">
